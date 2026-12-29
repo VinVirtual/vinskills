@@ -7,7 +7,7 @@
     "url": "https://github.com/VinVirtual"
   },
   "metadata": {
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "plugins": [
     {
@@ -86,7 +86,7 @@
         "source": "github",
         "repo": "VinVirtual/vin-picker",
         "ref": "main",
-        "sha": "ffc5699936e32f6a80382d58793efa8a80b84b59"
+        "sha": "abf2a678652e75e5ef228651dca763232effff69"
       },
       "description": "Give it a task in plain words: it searches this marketplace, says which skill fits and why, or that none does. It never installs by itself.",
       "category": "core",

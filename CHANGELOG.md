@@ -6,7 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-29
+
 ### Added
+- Eleven web and 3D skills: web-sounds, overlap-check, 2d-3d-switch, intro-film, live-wallpaper, crowd-3d,
+  city-block-3d, cave-world, real-roads-game, film-haze and time-shift-film. The marketplace now has 41.
 - [vin-picker](https://github.com/VinVirtual/vin-picker): an agent describes its task and gets the best
   skill in this marketplace, or hears that none fits. Every skill now has search words.
 - `vin-top`: the hand-picked top skills in one install.

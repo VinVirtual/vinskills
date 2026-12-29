@@ -1,6 +1,6 @@
 {
   "name": "vinskills",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "VinSkills: a Claude Code plugin marketplace that lists Lashvin Manimaran's skills, one public repository each.",
   "license": "MIT",

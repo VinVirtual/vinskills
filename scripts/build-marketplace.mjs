@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url'
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const MARKETPLACE_NAME = 'vinskills'
 const AUTHOR = { name: 'Lashvin Manimaran', url: 'https://github.com/VinVirtual' }
-const VERSION = '2.0.0'
+const VERSION = '2.1.0'
 
 export function loadCatalog (root = ROOT) {
   return JSON.parse(fs.readFileSync(path.join(root, 'catalog.json'), 'utf8'))
