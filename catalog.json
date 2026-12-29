@@ -390,6 +390,17 @@
       "goal": "Find text sitting on other text",
       "shot": "examples/fixture-site/scroll-bug.png",
       "keywords": ["overlap", "layout", "css", "sticky", "scroll", "bug", "broken", "hidden", "covered", "button", "overflow", "text", "website", "page", "responsive", "visual"]
+    },
+    {
+      "name": "2d-3d-switch",
+      "theme": "vin-web",
+      "repo": "VinVirtual/2d-3d-switch",
+      "ref": "main",
+      "sha": "5106cb4b0122c7d719d7e3a3770ed5eb8053be82",
+      "description": "Give a page a light 2D view and a rich 3D view: it opens the right one for each device, remembers the visitor's choice and falls back to 2D when 3D fails.",
+      "goal": "Offer my site in 2D and in 3D",
+      "shot": "examples/lighthouse/media/3d.jpg",
+      "keywords": ["2d", "3d", "switch", "toggle", "view", "website", "threejs", "webgl", "slow", "phone", "fallback", "light", "version", "performance", "loading"]
     }
   ],
   "projects": [

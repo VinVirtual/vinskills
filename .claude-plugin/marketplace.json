@@ -53,7 +53,7 @@
     {
       "name": "vin-web",
       "source": "./plugins/vin-web",
-      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. Installs: web-sounds, overlap-check.",
+      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. Installs: web-sounds, overlap-check, 2d-3d-switch.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1016,6 +1016,40 @@
         "page",
         "responsive",
         "visual"
+      ]
+    },
+    {
+      "name": "2d-3d-switch",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/2d-3d-switch",
+        "ref": "main",
+        "sha": "5106cb4b0122c7d719d7e3a3770ed5eb8053be82"
+      },
+      "description": "Give a page a light 2D view and a rich 3D view: it opens the right one for each device, remembers the visitor's choice and falls back to 2D when 3D fails.",
+      "category": "web",
+      "homepage": "https://github.com/VinVirtual/2d-3d-switch",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "2d",
+        "3d",
+        "switch",
+        "toggle",
+        "view",
+        "website",
+        "threejs",
+        "webgl",
+        "slow",
+        "phone",
+        "fallback",
+        "light",
+        "version",
+        "performance",
+        "loading"
       ]
     }
   ]
