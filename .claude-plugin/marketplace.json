@@ -63,7 +63,7 @@
     {
       "name": "vin-3d",
       "source": "./plugins/vin-3d",
-      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d.",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1159,6 +1159,40 @@
         "day",
         "phone",
         "background"
+      ]
+    },
+    {
+      "name": "cave-world",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/cave-world",
+        "ref": "main",
+        "sha": "3ecb1eb8e6d9bcf5d9f206748576fe0f74001b70"
+      },
+      "description": "Grow an underground world in code for three.js: rock, crystals, giant mushrooms, a waterfall and lanterns, to ride, walk or fly through. No models to download.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/cave-world",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "cave",
+        "underground",
+        "world",
+        "3d",
+        "threejs",
+        "webgl",
+        "procedural",
+        "terrain",
+        "crystals",
+        "waterfall",
+        "fantasy",
+        "explore",
+        "scene",
+        "game",
+        "environment"
       ]
     }
   ]

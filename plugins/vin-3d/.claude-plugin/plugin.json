@@ -16,6 +16,7 @@
   ],
   "dependencies": [
     "crowd-3d",
-    "city-block-3d"
+    "city-block-3d",
+    "cave-world"
   ]
 }

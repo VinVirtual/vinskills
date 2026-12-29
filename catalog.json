@@ -439,6 +439,17 @@
       "goal": "Make a lock screen that changes",
       "shot": "examples/hero.jpg",
       "keywords": ["wallpaper", "lockscreen", "lock", "screen", "iphone", "ios", "scriptable", "shortcuts", "weather", "sunrise", "time", "day", "phone", "background"]
+    },
+    {
+      "name": "cave-world",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/cave-world",
+      "ref": "main",
+      "sha": "3ecb1eb8e6d9bcf5d9f206748576fe0f74001b70",
+      "description": "Grow an underground world in code for three.js: rock, crystals, giant mushrooms, a waterfall and lanterns, to ride, walk or fly through. No models to download.",
+      "goal": "Build a cave to explore in 3D",
+      "shot": "docs/hall.jpg",
+      "keywords": ["cave", "underground", "world", "3d", "threejs", "webgl", "procedural", "terrain", "crystals", "waterfall", "fantasy", "explore", "scene", "game", "environment"]
     }
   ],
   "projects": [
