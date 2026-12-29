@@ -63,7 +63,7 @@
     {
       "name": "vin-3d",
       "source": "./plugins/vin-3d",
-      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world, real-roads-game.",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world, real-roads-game, film-haze.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1260,6 +1260,39 @@
         "handover",
         "splash",
         "landing"
+      ]
+    },
+    {
+      "name": "film-haze",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/film-haze",
+        "ref": "main",
+        "sha": "fd4f0b26a17d049c7cb2496c63dc1afb14d415ca"
+      },
+      "description": "Add real distance haze and a film finish to finished 3D renders: far things fade into warm air. Needs only the frames and a quick depth pass.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/film-haze",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "haze",
+        "fog",
+        "mist",
+        "blender",
+        "render",
+        "film",
+        "grain",
+        "depth",
+        "realistic",
+        "cinematic",
+        "vfx",
+        "composite",
+        "atmosphere",
+        "glow"
       ]
     }
   ]

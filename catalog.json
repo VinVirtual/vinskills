@@ -472,6 +472,17 @@
       "goal": "Open my site with a film",
       "shot": "examples/orrin-quay/media/film.jpg",
       "keywords": ["intro", "film", "opening", "video", "preloader", "loading", "website", "hero", "skip", "autoplay", "transition", "handover", "splash", "landing"]
+    },
+    {
+      "name": "film-haze",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/film-haze",
+      "ref": "main",
+      "sha": "fd4f0b26a17d049c7cb2496c63dc1afb14d415ca",
+      "description": "Add real distance haze and a film finish to finished 3D renders: far things fade into warm air. Needs only the frames and a quick depth pass.",
+      "goal": "Make a 3D render look real",
+      "shot": "examples/harbour/before-after.jpg",
+      "keywords": ["haze", "fog", "mist", "blender", "render", "film", "grain", "depth", "realistic", "cinematic", "vfx", "composite", "atmosphere", "glow"]
     }
   ],
   "projects": [
