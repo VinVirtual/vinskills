@@ -63,7 +63,7 @@
     {
       "name": "vin-3d",
       "source": "./plugins/vin-3d",
-      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d.",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1092,6 +1092,40 @@
         "audience",
         "office",
         "scene"
+      ]
+    },
+    {
+      "name": "city-block-3d",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/city-block-3d",
+        "ref": "main",
+        "sha": "4f58e37c53ee15cfa8a71e89a0ad59b21bcb3ee8"
+      },
+      "description": "Turn a real place on OpenStreetMap into a 3D city block: a GLB and one web page to walk or fly through by day, dusk and night, with street names.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/city-block-3d",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "city",
+        "street",
+        "map",
+        "openstreetmap",
+        "osm",
+        "buildings",
+        "3d",
+        "threejs",
+        "glb",
+        "real",
+        "place",
+        "town",
+        "walk",
+        "block",
+        "neighbourhood"
       ]
     }
   ]

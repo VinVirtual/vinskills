@@ -15,6 +15,7 @@
     "3d"
   ],
   "dependencies": [
-    "crowd-3d"
+    "crowd-3d",
+    "city-block-3d"
   ]
 }

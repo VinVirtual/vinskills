@@ -417,6 +417,17 @@
       "goal": "Fill a 3D scene with a crowd",
       "shot": "examples/desk-party/still.jpg",
       "keywords": ["crowd", "characters", "people", "robots", "threejs", "3d", "webgl", "instancing", "animation", "many", "audience", "office", "scene"]
+    },
+    {
+      "name": "city-block-3d",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/city-block-3d",
+      "ref": "main",
+      "sha": "4f58e37c53ee15cfa8a71e89a0ad59b21bcb3ee8",
+      "description": "Turn a real place on OpenStreetMap into a 3D city block: a GLB and one web page to walk or fly through by day, dusk and night, with street names.",
+      "goal": "Walk through a real street in 3D",
+      "shot": "examples/merdeka-square/dusk.jpg",
+      "keywords": ["city", "street", "map", "openstreetmap", "osm", "buildings", "3d", "threejs", "glb", "real", "place", "town", "walk", "block", "neighbourhood"]
     }
   ],
   "projects": [
