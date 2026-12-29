@@ -1,0 +1,20 @@
+{
+  "name": "vin-3d",
+  "displayName": "Vin 3D",
+  "version": "2.0.0",
+  "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. This bundle has no skills of its own: installing it installs its member plugins.",
+  "author": {
+    "name": "Lashvin Manimaran",
+    "url": "https://github.com/VinVirtual"
+  },
+  "homepage": "https://github.com/VinVirtual/vinskills",
+  "repository": "https://github.com/VinVirtual/vinskills",
+  "license": "MIT",
+  "keywords": [
+    "bundle",
+    "3d"
+  ],
+  "dependencies": [
+    "crowd-3d"
+  ]
+}

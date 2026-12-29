@@ -26,6 +26,11 @@
       "displayName": "Vin Web",
       "heading": "Better websites",
       "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text."
+    },
+    "vin-3d": {
+      "displayName": "Vin 3D",
+      "heading": "3D worlds and film",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films."
     }
   },
   "picks": {
@@ -401,6 +406,17 @@
       "goal": "Offer my site in 2D and in 3D",
       "shot": "examples/lighthouse/media/3d.jpg",
       "keywords": ["2d", "3d", "switch", "toggle", "view", "website", "threejs", "webgl", "slow", "phone", "fallback", "light", "version", "performance", "loading"]
+    },
+    {
+      "name": "crowd-3d",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/crowd-3d",
+      "ref": "main",
+      "sha": "cc5904c54907025fb9decda054efc0cc52b90e43",
+      "description": "Hundreds of moving characters in a three.js scene in a handful of draw calls: they idle, walk, type, cheer and wave, in rows, rings, grids or along a path.",
+      "goal": "Fill a 3D scene with a crowd",
+      "shot": "examples/desk-party/still.jpg",
+      "keywords": ["crowd", "characters", "people", "robots", "threejs", "3d", "webgl", "instancing", "animation", "many", "audience", "office", "scene"]
     }
   ],
   "projects": [

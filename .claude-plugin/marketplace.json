@@ -61,6 +61,16 @@
       ]
     },
     {
+      "name": "vin-3d",
+      "source": "./plugins/vin-3d",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d.",
+      "category": "bundle",
+      "tags": [
+        "bundle",
+        "3d"
+      ]
+    },
+    {
       "name": "vin-top",
       "source": "./plugins/vin-top",
       "description": "The hand-picked best of VinSkills in one install: a skill chooser for your agent, a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. Installs: vin-picker, reel-studio, vin-site-qa, vin-meter, vin-docs, share-cards, eval-studio, robot-viewer, ar-models.",
@@ -1050,6 +1060,38 @@
         "version",
         "performance",
         "loading"
+      ]
+    },
+    {
+      "name": "crowd-3d",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/crowd-3d",
+        "ref": "main",
+        "sha": "cc5904c54907025fb9decda054efc0cc52b90e43"
+      },
+      "description": "Hundreds of moving characters in a three.js scene in a handful of draw calls: they idle, walk, type, cheer and wave, in rows, rings, grids or along a path.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/crowd-3d",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "crowd",
+        "characters",
+        "people",
+        "robots",
+        "threejs",
+        "3d",
+        "webgl",
+        "instancing",
+        "animation",
+        "many",
+        "audience",
+        "office",
+        "scene"
       ]
     }
   ]
