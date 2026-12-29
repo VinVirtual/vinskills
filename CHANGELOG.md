@@ -7,6 +7,8 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- [vin-picker](https://github.com/VinVirtual/vin-picker): an agent describes its task and gets the best
+  skill in this marketplace, or hears that none fits. Every skill now has search words.
 - `vin-top`: the hand-picked top skills in one install.
 - The README shows a real result from each skill that has one, says what each skill is for in plain
   words, and gives every skill its own install line.

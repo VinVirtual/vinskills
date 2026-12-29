@@ -2,7 +2,7 @@
   "name": "vin-top",
   "displayName": "Vin Top",
   "version": "2.0.0",
-  "description": "The hand-picked best of VinSkills in one install: a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. This bundle has no skills of its own: installing it installs its member plugins.",
+  "description": "The hand-picked best of VinSkills in one install: a skill chooser for your agent, a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. This bundle has no skills of its own: installing it installs its member plugins.",
   "author": {
     "name": "Lashvin Manimaran",
     "url": "https://github.com/VinVirtual"
@@ -15,6 +15,7 @@
     "top"
   ],
   "dependencies": [
+    "vin-picker",
     "reel-studio",
     "vin-site-qa",
     "vin-meter",

@@ -53,9 +53,9 @@ test('private products and non-skill projects are not installable plugins', () =
   for (const n of ['crowd-lights', 'photo-drop', 'dual-memory', 'malay-eval', 'lashvin.com']) assert.ok(!names.includes(n), n)
 })
 
-test('vin-core is a bundle of the eight core skill repositories', () => {
+test('vin-core is a bundle of the nine core skill repositories', () => {
   const core = buildThemeManifest(loadCatalog(), 'vin-core')
-  assert.deepEqual([...core.dependencies].sort(), ['vin-agent-orchestration', 'vin-docs', 'vin-house-build', 'vin-meter', 'vin-navigator', 'vin-scriptlens', 'vin-site-qa', 'vin-squeeze'])
+  assert.deepEqual([...core.dependencies].sort(), ['vin-agent-orchestration', 'vin-docs', 'vin-house-build', 'vin-meter', 'vin-navigator', 'vin-picker', 'vin-scriptlens', 'vin-site-qa', 'vin-squeeze'])
   for (const n of core.dependencies) assert.equal(loadCatalog().skills.find(s => s.name === n).repo, `VinVirtual/${n}`)
 })
 

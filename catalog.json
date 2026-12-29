@@ -5,7 +5,7 @@
     "vin-core": {
       "displayName": "Vin Core",
       "heading": "Work faster in Claude Code",
-      "description": "House workflow and context tools: ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON."
+      "description": "House workflow and context tools: choose a skill, ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON."
     },
     "vin-media": {
       "displayName": "Vin Media",
@@ -27,8 +27,9 @@
     "vin-top": {
       "displayName": "Vin Top",
       "heading": "Start here: the top skills",
-      "description": "The hand-picked best of VinSkills in one install: a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models.",
+      "description": "The hand-picked best of VinSkills in one install: a skill chooser for your agent, a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models.",
       "skills": [
+        "vin-picker",
         "reel-studio",
         "vin-site-qa",
         "vin-meter",
@@ -41,6 +42,17 @@
     }
   },
   "skills": [
+    {
+      "name": "vin-picker",
+      "theme": "vin-core",
+      "repo": "VinVirtual/vin-picker",
+      "ref": "main",
+      "sha": "ffc5699936e32f6a80382d58793efa8a80b84b59",
+      "description": "Give it a task in plain words: it searches this marketplace, says which skill fits and why, or that none does. It never installs by itself.",
+      "goal": "Let my agent choose the right skill",
+      "shot": "docs/demo.png",
+      "keywords": ["choose", "find", "recommend", "which", "skill", "marketplace", "plugin", "install", "discover", "best", "top"]
+    },
     {
       "name": "vin-house-build",
       "theme": "vin-core",

@@ -2,7 +2,7 @@
   "name": "vin-core",
   "displayName": "Vin Core",
   "version": "2.0.0",
-  "description": "House workflow and context tools: ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON. This bundle has no skills of its own: installing it installs its member plugins.",
+  "description": "House workflow and context tools: choose a skill, ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON. This bundle has no skills of its own: installing it installs its member plugins.",
   "author": {
     "name": "Lashvin Manimaran",
     "url": "https://github.com/VinVirtual"
@@ -15,6 +15,7 @@
     "core"
   ],
   "dependencies": [
+    "vin-picker",
     "vin-house-build",
     "vin-agent-orchestration",
     "vin-site-qa",

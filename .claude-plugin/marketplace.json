@@ -13,7 +13,7 @@
     {
       "name": "vin-core",
       "source": "./plugins/vin-core",
-      "description": "House workflow and context tools: ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON. Installs: vin-house-build, vin-agent-orchestration, vin-site-qa, vin-meter, vin-navigator, vin-docs, vin-squeeze, vin-scriptlens.",
+      "description": "House workflow and context tools: choose a skill, ship with agents, web QA, a token and cost meter, symbol navigation, documents to Markdown, output squeezing and scripts over big JSON. Installs: vin-picker, vin-house-build, vin-agent-orchestration, vin-site-qa, vin-meter, vin-navigator, vin-docs, vin-squeeze, vin-scriptlens.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -53,10 +53,40 @@
     {
       "name": "vin-top",
       "source": "./plugins/vin-top",
-      "description": "The hand-picked best of VinSkills in one install: a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. Installs: reel-studio, vin-site-qa, vin-meter, vin-docs, share-cards, eval-studio, robot-viewer, ar-models.",
+      "description": "The hand-picked best of VinSkills in one install: a skill chooser for your agent, a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. Installs: vin-picker, reel-studio, vin-site-qa, vin-meter, vin-docs, share-cards, eval-studio, robot-viewer, ar-models.",
       "category": "bundle",
       "tags": [
         "bundle",
+        "top"
+      ]
+    },
+    {
+      "name": "vin-picker",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/vin-picker",
+        "ref": "main",
+        "sha": "ffc5699936e32f6a80382d58793efa8a80b84b59"
+      },
+      "description": "Give it a task in plain words: it searches this marketplace, says which skill fits and why, or that none does. It never installs by itself.",
+      "category": "core",
+      "homepage": "https://github.com/VinVirtual/vin-picker",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "choose",
+        "find",
+        "recommend",
+        "which",
+        "skill",
+        "marketplace",
+        "plugin",
+        "install",
+        "discover",
+        "best",
         "top"
       ]
     },
