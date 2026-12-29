@@ -63,7 +63,7 @@
     {
       "name": "vin-3d",
       "source": "./plugins/vin-3d",
-      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world, real-roads-game, film-haze.",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world, real-roads-game, film-haze, time-shift-film.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1293,6 +1293,40 @@
         "composite",
         "atmosphere",
         "glow"
+      ]
+    },
+    {
+      "name": "time-shift-film",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/time-shift-film",
+        "ref": "main",
+        "sha": "ff65870d0062651d38606e399eac830b3176d653"
+      },
+      "description": "Render one continuous Blender shot in which a place changes era while the camera keeps moving: brick houses crumble and new ones rise. Starts from a small JSON plan.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/time-shift-film",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "time",
+        "travel",
+        "era",
+        "transition",
+        "morph",
+        "blender",
+        "city",
+        "render",
+        "camera",
+        "timelapse",
+        "history",
+        "future",
+        "video",
+        "loop",
+        "cinematic"
       ]
     }
   ]

@@ -483,6 +483,17 @@
       "goal": "Make a 3D render look real",
       "shot": "examples/harbour/before-after.jpg",
       "keywords": ["haze", "fog", "mist", "blender", "render", "film", "grain", "depth", "realistic", "cinematic", "vfx", "composite", "atmosphere", "glow"]
+    },
+    {
+      "name": "time-shift-film",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/time-shift-film",
+      "ref": "main",
+      "sha": "ff65870d0062651d38606e399eac830b3176d653",
+      "description": "Render one continuous Blender shot in which a place changes era while the camera keeps moving: brick houses crumble and new ones rise. Starts from a small JSON plan.",
+      "goal": "Film one place changing through time",
+      "shot": "examples/canal/still.jpg",
+      "keywords": ["time", "travel", "era", "transition", "morph", "blender", "city", "render", "camera", "timelapse", "history", "future", "video", "loop", "cinematic"]
     }
   ],
   "projects": [
