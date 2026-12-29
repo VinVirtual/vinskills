@@ -15,6 +15,7 @@
     "web"
   ],
   "dependencies": [
-    "web-sounds"
+    "web-sounds",
+    "overlap-check"
   ]
 }

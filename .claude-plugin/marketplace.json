@@ -53,7 +53,7 @@
     {
       "name": "vin-web",
       "source": "./plugins/vin-web",
-      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. Installs: web-sounds.",
+      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. Installs: web-sounds, overlap-check.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -981,6 +981,41 @@
         "web-audio",
         "mute",
         "rain"
+      ]
+    },
+    {
+      "name": "overlap-check",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/overlap-check",
+        "ref": "main",
+        "sha": "0b1c8f376e0944c0c313112cde9f9f67510a8860"
+      },
+      "description": "Scroll a page at several sizes and catch text on top of text, covered buttons, sideways scrolling and cut-off words, each with a picture, a likely cause and a fix.",
+      "category": "web",
+      "homepage": "https://github.com/VinVirtual/overlap-check",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "overlap",
+        "layout",
+        "css",
+        "sticky",
+        "scroll",
+        "bug",
+        "broken",
+        "hidden",
+        "covered",
+        "button",
+        "overflow",
+        "text",
+        "website",
+        "page",
+        "responsive",
+        "visual"
       ]
     }
   ]

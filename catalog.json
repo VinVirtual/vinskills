@@ -379,6 +379,17 @@
       "goal": "Give a website or game its sounds",
       "shot": "examples/soundboard.png",
       "keywords": ["sound", "audio", "effects", "sfx", "ambience", "music", "game", "website", "button", "click", "noise", "web-audio", "mute", "rain"]
+    },
+    {
+      "name": "overlap-check",
+      "theme": "vin-web",
+      "repo": "VinVirtual/overlap-check",
+      "ref": "main",
+      "sha": "0b1c8f376e0944c0c313112cde9f9f67510a8860",
+      "description": "Scroll a page at several sizes and catch text on top of text, covered buttons, sideways scrolling and cut-off words, each with a picture, a likely cause and a fix.",
+      "goal": "Find text sitting on other text",
+      "shot": "examples/fixture-site/scroll-bug.png",
+      "keywords": ["overlap", "layout", "css", "sticky", "scroll", "bug", "broken", "hidden", "covered", "button", "overflow", "text", "website", "page", "responsive", "visual"]
     }
   ],
   "projects": [
