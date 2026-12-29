@@ -450,6 +450,17 @@
       "goal": "Build a cave to explore in 3D",
       "shot": "docs/hall.jpg",
       "keywords": ["cave", "underground", "world", "3d", "threejs", "webgl", "procedural", "terrain", "crystals", "waterfall", "fantasy", "explore", "scene", "game", "environment"]
+    },
+    {
+      "name": "real-roads-game",
+      "theme": "vin-3d",
+      "repo": "VinVirtual/real-roads-game",
+      "ref": "main",
+      "sha": "6f2f145a77022bd6db4c7577c1051c0ca1a58ba5",
+      "description": "Turn real OpenStreetMap streets into a browser game: a smooth, checked track and Late Letters, an original three.js delivery ride, in one HTML file.",
+      "goal": "Make a game on real streets",
+      "shot": "examples/lisbon/still-ride.jpg",
+      "keywords": ["game", "streets", "map", "openstreetmap", "osm", "track", "road", "runner", "racing", "threejs", "browser", "city", "real", "endless", "scooter"]
     }
   ],
   "projects": [

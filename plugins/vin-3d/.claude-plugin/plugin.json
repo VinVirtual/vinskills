@@ -17,6 +17,7 @@
   "dependencies": [
     "crowd-3d",
     "city-block-3d",
-    "cave-world"
+    "cave-world",
+    "real-roads-game"
   ]
 }

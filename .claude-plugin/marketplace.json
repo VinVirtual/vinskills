@@ -63,7 +63,7 @@
     {
       "name": "vin-3d",
       "source": "./plugins/vin-3d",
-      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world.",
+      "description": "Real streets, game roads, crowds and caves for three.js, and distance haze and time shifts for Blender films. Installs: crowd-3d, city-block-3d, cave-world, real-roads-game.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1193,6 +1193,40 @@
         "scene",
         "game",
         "environment"
+      ]
+    },
+    {
+      "name": "real-roads-game",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/real-roads-game",
+        "ref": "main",
+        "sha": "6f2f145a77022bd6db4c7577c1051c0ca1a58ba5"
+      },
+      "description": "Turn real OpenStreetMap streets into a browser game: a smooth, checked track and Late Letters, an original three.js delivery ride, in one HTML file.",
+      "category": "3d",
+      "homepage": "https://github.com/VinVirtual/real-roads-game",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "game",
+        "streets",
+        "map",
+        "openstreetmap",
+        "osm",
+        "track",
+        "road",
+        "runner",
+        "racing",
+        "threejs",
+        "browser",
+        "city",
+        "real",
+        "endless",
+        "scooter"
       ]
     }
   ]
