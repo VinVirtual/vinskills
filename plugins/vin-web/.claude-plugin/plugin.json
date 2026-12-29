@@ -17,6 +17,7 @@
   "dependencies": [
     "web-sounds",
     "overlap-check",
-    "2d-3d-switch"
+    "2d-3d-switch",
+    "intro-film"
   ]
 }

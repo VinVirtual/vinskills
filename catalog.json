@@ -461,6 +461,17 @@
       "goal": "Make a game on real streets",
       "shot": "examples/lisbon/still-ride.jpg",
       "keywords": ["game", "streets", "map", "openstreetmap", "osm", "track", "road", "runner", "racing", "threejs", "browser", "city", "real", "endless", "scooter"]
+    },
+    {
+      "name": "intro-film",
+      "theme": "vin-web",
+      "repo": "VinVirtual/intro-film",
+      "ref": "main",
+      "sha": "c5c8e524c37460c5eb8c0057e980865c6dfe5ded",
+      "description": "Give a website an opening film that plays while the real page loads behind it, can be skipped at once, plays once, and turns into the page.",
+      "goal": "Open my site with a film",
+      "shot": "examples/orrin-quay/media/film.jpg",
+      "keywords": ["intro", "film", "opening", "video", "preloader", "loading", "website", "hero", "skip", "autoplay", "transition", "handover", "splash", "landing"]
     }
   ],
   "projects": [
