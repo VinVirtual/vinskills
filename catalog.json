@@ -363,7 +363,7 @@
       "theme": "vin-ai-eval",
       "repo": "VinVirtual/skill-ci",
       "ref": "main",
-      "sha": "ba5b72f63c1b0a6061b7d088c784d2e409fd89c8",
+      "sha": "033a07cc6bdeeca37d197c8d362944827ae69fa1",
       "description": "GitHub Action and CLI that checks Claude Code skill repos: SKILL.md lint, secrets scan, script safety, media budget.",
       "goal": "Check a skill repository",
       "shot": "docs/summary-pass.png",
