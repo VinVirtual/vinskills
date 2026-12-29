@@ -1,0 +1,20 @@
+{
+  "name": "vin-web",
+  "displayName": "Vin Web",
+  "version": "2.0.0",
+  "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. This bundle has no skills of its own: installing it installs its member plugins.",
+  "author": {
+    "name": "Lashvin Manimaran",
+    "url": "https://github.com/VinVirtual"
+  },
+  "homepage": "https://github.com/VinVirtual/vinskills",
+  "repository": "https://github.com/VinVirtual/vinskills",
+  "license": "MIT",
+  "keywords": [
+    "bundle",
+    "web"
+  ],
+  "dependencies": [
+    "web-sounds"
+  ]
+}

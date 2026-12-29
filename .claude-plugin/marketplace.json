@@ -51,6 +51,16 @@
       ]
     },
     {
+      "name": "vin-web",
+      "source": "./plugins/vin-web",
+      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text. Installs: web-sounds.",
+      "category": "bundle",
+      "tags": [
+        "bundle",
+        "web"
+      ]
+    },
+    {
       "name": "vin-top",
       "source": "./plugins/vin-top",
       "description": "The hand-picked best of VinSkills in one install: a skill chooser for your agent, a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. Installs: vin-picker, reel-studio, vin-site-qa, vin-meter, vin-docs, share-cards, eval-studio, robot-viewer, ar-models.",
@@ -938,6 +948,39 @@
         "secrets",
         "validate",
         "skill.md"
+      ]
+    },
+    {
+      "name": "web-sounds",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/web-sounds",
+        "ref": "main",
+        "sha": "b5444dc0c7674463078c43edc98802d5976b0a0f"
+      },
+      "description": "Sound effects and ambience made in code, with no audio files: 26 sounds, a mute button that remembers, and a soundboard to tune them.",
+      "category": "web",
+      "homepage": "https://github.com/VinVirtual/web-sounds",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "sound",
+        "audio",
+        "effects",
+        "sfx",
+        "ambience",
+        "music",
+        "game",
+        "website",
+        "button",
+        "click",
+        "noise",
+        "web-audio",
+        "mute",
+        "rain"
       ]
     }
   ]

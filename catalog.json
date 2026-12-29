@@ -21,6 +21,11 @@
       "displayName": "Vin AI Eval",
       "heading": "Test and explain AI",
       "description": "Test chatbots and agents like software, benchmark a local voice assistant, replay agent sessions and lint skill repos."
+    },
+    "vin-web": {
+      "displayName": "Vin Web",
+      "heading": "Better websites",
+      "description": "Give a website sound, a 2D and a 3D version, an opening film, and a check that no text sits on other text."
     }
   },
   "picks": {
@@ -363,6 +368,17 @@
       "goal": "Check a skill repository",
       "shot": "docs/summary-pass.png",
       "keywords": ["skill", "lint", "github", "action", "ci", "check", "secrets", "validate", "skill.md"]
+    },
+    {
+      "name": "web-sounds",
+      "theme": "vin-web",
+      "repo": "VinVirtual/web-sounds",
+      "ref": "main",
+      "sha": "b5444dc0c7674463078c43edc98802d5976b0a0f",
+      "description": "Sound effects and ambience made in code, with no audio files: 26 sounds, a mute button that remembers, and a soundboard to tune them.",
+      "goal": "Give a website or game its sounds",
+      "shot": "examples/soundboard.png",
+      "keywords": ["sound", "audio", "effects", "sfx", "ambience", "music", "game", "website", "button", "click", "noise", "web-audio", "mute", "rain"]
     }
   ],
   "projects": [
