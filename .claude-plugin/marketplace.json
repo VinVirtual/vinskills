@@ -75,7 +75,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "ship",
+        "release",
+        "publish",
+        "plan",
+        "brief",
+        "review",
+        "agents",
+        "workflow",
+        "project",
+        "build"
+      ]
     },
     {
       "name": "vin-agent-orchestration",
@@ -92,7 +104,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "subagent",
+        "parallel",
+        "delegate",
+        "multi-agent",
+        "brief",
+        "worktree",
+        "collision",
+        "swarm",
+        "team"
+      ]
     },
     {
       "name": "vin-site-qa",
@@ -109,7 +132,24 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "website",
+        "page",
+        "browser",
+        "screenshot",
+        "accessibility",
+        "a11y",
+        "seo",
+        "csp",
+        "lighthouse",
+        "performance",
+        "mobile",
+        "responsive",
+        "audit",
+        "launch",
+        "test"
+      ]
     },
     {
       "name": "vin-meter",
@@ -126,7 +166,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "cost",
+        "usage",
+        "spend",
+        "tokens",
+        "bill",
+        "budget",
+        "money",
+        "price",
+        "expensive",
+        "limit"
+      ]
     },
     {
       "name": "vin-navigator",
@@ -143,7 +195,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "code",
+        "symbol",
+        "function",
+        "class",
+        "definition",
+        "reference",
+        "search",
+        "refactor",
+        "codebase",
+        "index"
+      ]
     },
     {
       "name": "vin-docs",
@@ -160,7 +224,25 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "pdf",
+        "docx",
+        "word",
+        "excel",
+        "xlsx",
+        "powerpoint",
+        "pptx",
+        "html",
+        "markdown",
+        "convert",
+        "document",
+        "contract",
+        "invoice",
+        "extract",
+        "table",
+        "read"
+      ]
     },
     {
       "name": "vin-squeeze",
@@ -177,7 +259,20 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "log",
+        "output",
+        "trim",
+        "truncate",
+        "shorten",
+        "context",
+        "tokens",
+        "build",
+        "error",
+        "noisy",
+        "long"
+      ]
     },
     {
       "name": "vin-scriptlens",
@@ -194,7 +289,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "json",
+        "api",
+        "response",
+        "filter",
+        "query",
+        "count",
+        "aggregate",
+        "large",
+        "data"
+      ]
     },
     {
       "name": "reel-studio",
@@ -211,7 +317,22 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "video",
+        "tiktok",
+        "reel",
+        "short",
+        "promo",
+        "advert",
+        "explainer",
+        "animation",
+        "social",
+        "captions",
+        "voiceover",
+        "marketing",
+        "clip"
+      ]
     },
     {
       "name": "podcast-studio",
@@ -228,7 +349,17 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "podcast",
+        "audio",
+        "episode",
+        "article",
+        "blog",
+        "voices",
+        "interview",
+        "listen"
+      ]
     },
     {
       "name": "dub-studio",
@@ -245,7 +376,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "dub",
+        "translate",
+        "video",
+        "language",
+        "subtitles",
+        "voiceover",
+        "localise",
+        "spanish",
+        "french"
+      ]
     },
     {
       "name": "site-narrator",
@@ -262,7 +404,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "website",
+        "voice",
+        "read",
+        "aloud",
+        "audio",
+        "accessibility",
+        "narration",
+        "listen",
+        "speech"
+      ]
     },
     {
       "name": "avatar-studio",
@@ -279,7 +432,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "avatar",
+        "character",
+        "portrait",
+        "cartoon",
+        "talking",
+        "video",
+        "speak",
+        "presenter",
+        "lipsync"
+      ]
     },
     {
       "name": "talking-head",
@@ -296,7 +460,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "head",
+        "face",
+        "3d",
+        "portrait",
+        "mascot",
+        "web",
+        "interactive",
+        "assistant",
+        "blink"
+      ]
     },
     {
       "name": "course-studio",
@@ -313,7 +488,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "course",
+        "lesson",
+        "quiz",
+        "teach",
+        "training",
+        "learn",
+        "education",
+        "tutorial",
+        "glossary",
+        "students"
+      ]
     },
     {
       "name": "share-cards",
@@ -330,7 +517,22 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "open",
+        "graph",
+        "og",
+        "image",
+        "link",
+        "preview",
+        "social",
+        "card",
+        "twitter",
+        "meta",
+        "tags",
+        "thumbnail",
+        "whatsapp"
+      ]
     },
     {
       "name": "changelog-studio",
@@ -347,7 +549,17 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "changelog",
+        "release",
+        "notes",
+        "git",
+        "commits",
+        "version",
+        "tag",
+        "announce"
+      ]
     },
     {
       "name": "urdf-doctor",
@@ -364,7 +576,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "urdf",
+        "robot",
+        "repair",
+        "broken",
+        "validate",
+        "mjcf",
+        "inertia",
+        "mesh",
+        "mujoco",
+        "fix"
+      ]
     },
     {
       "name": "robot-viewer",
@@ -381,7 +605,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "urdf",
+        "robot",
+        "web",
+        "embed",
+        "viewer",
+        "3d",
+        "glb",
+        "component",
+        "display",
+        "joint"
+      ]
     },
     {
       "name": "retarget-studio",
@@ -398,7 +634,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "motion",
+        "capture",
+        "bvh",
+        "mocap",
+        "humanoid",
+        "retarget",
+        "dance",
+        "human",
+        "animation",
+        "robot"
+      ]
     },
     {
       "name": "physics-studio",
@@ -415,7 +663,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "mujoco",
+        "physics",
+        "simulation",
+        "simulate",
+        "robot",
+        "task",
+        "pick",
+        "grasp",
+        "video"
+      ]
     },
     {
       "name": "replay-studio",
@@ -432,7 +691,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "rosbag",
+        "mcap",
+        "lerobot",
+        "recording",
+        "episode",
+        "replay",
+        "dataset",
+        "csv",
+        "timeline",
+        "teleop"
+      ]
     },
     {
       "name": "robot-reel",
@@ -449,7 +720,16 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "robot",
+        "showcase",
+        "video",
+        "urdf",
+        "promo",
+        "narrated",
+        "turntable"
+      ]
     },
     {
       "name": "ar-models",
@@ -466,7 +746,24 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "ar",
+        "augmented",
+        "reality",
+        "usdz",
+        "glb",
+        "iphone",
+        "android",
+        "phone",
+        "3d",
+        "model",
+        "room",
+        "quick",
+        "look",
+        "furniture",
+        "product"
+      ]
     },
     {
       "name": "scan-studio",
@@ -483,7 +780,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "scan",
+        "photogrammetry",
+        "photo",
+        "video",
+        "object",
+        "3d",
+        "model",
+        "phone",
+        "mesh",
+        "capture"
+      ]
     },
     {
       "name": "eval-studio",
@@ -500,7 +809,21 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "eval",
+        "evaluate",
+        "chatbot",
+        "rag",
+        "agent",
+        "test",
+        "score",
+        "regression",
+        "llm",
+        "quality",
+        "accuracy",
+        "hallucination"
+      ]
     },
     {
       "name": "voice-loop",
@@ -517,7 +840,19 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "voice",
+        "assistant",
+        "whisper",
+        "speech",
+        "microphone",
+        "local",
+        "offline",
+        "talk",
+        "latency",
+        "llm"
+      ]
     },
     {
       "name": "trace-studio",
@@ -534,7 +869,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "agent",
+        "trace",
+        "session",
+        "replay",
+        "transcript",
+        "debug",
+        "share",
+        "anonymise",
+        "explain"
+      ]
     },
     {
       "name": "skill-ci",
@@ -551,7 +897,18 @@
       "author": {
         "name": "Lashvin Manimaran",
         "url": "https://github.com/VinVirtual"
-      }
+      },
+      "keywords": [
+        "skill",
+        "lint",
+        "github",
+        "action",
+        "ci",
+        "check",
+        "secrets",
+        "validate",
+        "skill.md"
+      ]
     }
   ]
 }

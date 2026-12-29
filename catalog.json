@@ -48,7 +48,8 @@
       "ref": "main",
       "sha": "b59baf42c2f055c6f3f4decd2b7e13b2c45da8a2",
       "description": "The house flow from brief to release with agents, the agent rules, a privacy scan and a fresh-clone test.",
-      "goal": "Ship a project with agents"
+      "goal": "Ship a project with agents",
+      "keywords": ["ship", "release", "publish", "plan", "brief", "review", "agents", "workflow", "project", "build"]
     },
     {
       "name": "vin-agent-orchestration",
@@ -57,7 +58,8 @@
       "ref": "main",
       "sha": "ecdb30cf8a87e898d29b6121d2aea874df759413",
       "description": "Brief subagents well, run them in parallel in one repo without collisions, get comparable reports.",
-      "goal": "Run several agents without collisions"
+      "goal": "Run several agents without collisions",
+      "keywords": ["subagent", "parallel", "delegate", "multi-agent", "brief", "worktree", "collision", "swarm", "team"]
     },
     {
       "name": "vin-site-qa",
@@ -67,7 +69,8 @@
       "sha": "f7424a5b404355d511d4c33a9139d9eef1ee2d9e",
       "description": "Ship-check a page: screenshots at 390/1024/1440 in both themes and WebKit iPhone, console, CSP, prerender/SEO, quick a11y, LCP/CLS/JS.",
       "goal": "Check a page before it ships",
-      "shot": "examples/output/chromium-1440-dark.png"
+      "shot": "examples/output/chromium-1440-dark.png",
+      "keywords": ["website", "page", "browser", "screenshot", "accessibility", "a11y", "seo", "csp", "lighthouse", "performance", "mobile", "responsive", "audit", "launch", "test"]
     },
     {
       "name": "vin-meter",
@@ -76,7 +79,8 @@
       "ref": "main",
       "sha": "2da21b0315950d4c0be9660e43d54a8c9e186f8e",
       "description": "Token and cost meter over local Claude Code transcripts, by day, project, model, tool and task category.",
-      "goal": "See what I spend on Claude"
+      "goal": "See what I spend on Claude",
+      "keywords": ["cost", "usage", "spend", "tokens", "bill", "budget", "money", "price", "expensive", "limit"]
     },
     {
       "name": "vin-navigator",
@@ -85,7 +89,8 @@
       "ref": "main",
       "sha": "5fdae2d867c059f3a279ff27dbbfe22714e04891",
       "description": "Symbol index for JS/TS/Python/Go/Swift: find, show, refs, outline, so edits target one symbol.",
-      "goal": "Read one function, not the whole file"
+      "goal": "Read one function, not the whole file",
+      "keywords": ["code", "symbol", "function", "class", "definition", "reference", "search", "refactor", "codebase", "index"]
     },
     {
       "name": "vin-docs",
@@ -94,7 +99,8 @@
       "ref": "main",
       "sha": "a479617106f33c47c22fc12f8586f618513e6b4d",
       "description": "PDF, DOCX, XLSX, PPTX and HTML to clean Markdown on this machine, with tables and page markers.",
-      "goal": "Turn a PDF or Office file into Markdown"
+      "goal": "Turn a PDF or Office file into Markdown",
+      "keywords": ["pdf", "docx", "word", "excel", "xlsx", "powerpoint", "pptx", "html", "markdown", "convert", "document", "contract", "invoice", "extract", "table", "read"]
     },
     {
       "name": "vin-squeeze",
@@ -103,7 +109,8 @@
       "ref": "main",
       "sha": "047eddc5490e538aadcc1757f54190221316c9ef",
       "description": "Shrink long logs, command output and JSON before they enter context, keeping every error line.",
-      "goal": "Shrink a long log"
+      "goal": "Shrink a long log",
+      "keywords": ["log", "output", "trim", "truncate", "shorten", "context", "tokens", "build", "error", "noisy", "long"]
     },
     {
       "name": "vin-scriptlens",
@@ -112,7 +119,8 @@
       "ref": "main",
       "sha": "e682f430f9118895331537e24ed5cc1383bb4ac2",
       "description": "Run a small sandboxed script over a big JSON response; only the answer enters context.",
-      "goal": "Get one answer out of a big JSON file"
+      "goal": "Get one answer out of a big JSON file",
+      "keywords": ["json", "api", "response", "filter", "query", "count", "aggregate", "large", "data"]
     },
     {
       "name": "reel-studio",
@@ -122,7 +130,8 @@
       "sha": "3968fce2e868be5617a443c46a168a9ad3a4fd49",
       "description": "Short voiced motion-graphics videos from a text script, made entirely on your own machine.",
       "goal": "Make a short video with a voice",
-      "shot": "examples/datastory/poster.jpg"
+      "shot": "examples/datastory/poster.jpg",
+      "keywords": ["video", "tiktok", "reel", "short", "promo", "advert", "explainer", "animation", "social", "captions", "voiceover", "marketing", "clip"]
     },
     {
       "name": "podcast-studio",
@@ -132,7 +141,8 @@
       "sha": "fd4f2485283de0ed136fe1e193ce31863f437995",
       "description": "Two-voice podcast episodes made on your own machine from an article or script: voices, mix, chapters, captions, show notes and an audiogram video.",
       "goal": "Turn an article into a podcast",
-      "shot": "docs/preview.webp"
+      "shot": "docs/preview.webp",
+      "keywords": ["podcast", "audio", "episode", "article", "blog", "voices", "interview", "listen"]
     },
     {
       "name": "dub-studio",
@@ -142,7 +152,8 @@
       "sha": "7cb579cafa538c4bdc4e7b71c1a0e4f2b78722e5",
       "description": "Translate and re-voice a video locally with synthetic voices, keeping the music, with bilingual subtitles.",
       "goal": "Dub a video into another language",
-      "shot": "examples/potting-shed/out/es/sheet.png"
+      "shot": "examples/potting-shed/out/es/sheet.png",
+      "keywords": ["dub", "translate", "video", "language", "subtitles", "voiceover", "localise", "spanish", "french"]
     },
     {
       "name": "site-narrator",
@@ -151,7 +162,8 @@
       "ref": "main",
       "sha": "6aaf55d5bc6e480d6a9fa0523a78aab3fcbda66d",
       "description": "Give any website a recorded voice with no paid service: record its text locally and play it in the browser.",
-      "goal": "Let a website read itself aloud"
+      "goal": "Let a website read itself aloud",
+      "keywords": ["website", "voice", "read", "aloud", "audio", "accessibility", "narration", "listen", "speech"]
     },
     {
       "name": "avatar-studio",
@@ -161,7 +173,8 @@
       "sha": "4fbabcec3537d4ef09a23b65b1dcec9dcdb36ae8",
       "description": "Turn a drawn portrait and a script into a video of that character speaking it, made locally and labelled as computer-generated.",
       "goal": "Make a drawn character speak",
-      "shot": "examples/juno/preview.webp"
+      "shot": "examples/juno/preview.webp",
+      "keywords": ["avatar", "character", "portrait", "cartoon", "talking", "video", "speak", "presenter", "lipsync"]
     },
     {
       "name": "talking-head",
@@ -171,7 +184,8 @@
       "sha": "87c40ebc3aa53f646861f0930e6b66c36b46278d",
       "description": "Turn one illustrated portrait into a 3D head for a web page that follows the pointer, blinks and talks.",
       "goal": "Put a 3D head on a web page",
-      "shot": "examples/juno/out/preview.png"
+      "shot": "examples/juno/out/preview.png",
+      "keywords": ["head", "face", "3d", "portrait", "mascot", "web", "interactive", "assistant", "blink"]
     },
     {
       "name": "course-studio",
@@ -181,7 +195,8 @@
       "sha": "9e8ac70a203d6630ab17cf7d78dd8a82d5304d7b",
       "description": "Turn your documents into a static interactive course site: cited lessons read aloud, quizzes with proof, glossary, search and progress.",
       "goal": "Turn my documents into a course",
-      "shot": "docs/screenshot.jpg"
+      "shot": "docs/screenshot.jpg",
+      "keywords": ["course", "lesson", "quiz", "teach", "training", "learn", "education", "tutorial", "glossary", "students"]
     },
     {
       "name": "share-cards",
@@ -191,7 +206,8 @@
       "sha": "b2f71ea06fe2f29cdf2bbaa6b8bac9b1411b90d0",
       "description": "Link-preview images and per-page share tags for every page of a website, from one HTML template.",
       "goal": "Make link previews for every page",
-      "shot": "examples/site/cards-preview/contact-sheet.png"
+      "shot": "examples/site/cards-preview/contact-sheet.png",
+      "keywords": ["open", "graph", "og", "image", "link", "preview", "social", "card", "twitter", "meta", "tags", "thumbnail", "whatsapp"]
     },
     {
       "name": "changelog-studio",
@@ -201,7 +217,8 @@
       "sha": "44675669d135684f84a79fab7a6ad8b26405f6a1",
       "description": "A git range becomes checked release notes, a CHANGELOG section, a 30-second release reel and a share card.",
       "goal": "Turn commits into release notes",
-      "shot": "examples/eval-studio-v1.0.0/share-card.jpg"
+      "shot": "examples/eval-studio-v1.0.0/share-card.jpg",
+      "keywords": ["changelog", "release", "notes", "git", "commits", "version", "tag", "announce"]
     },
     {
       "name": "urdf-doctor",
@@ -211,7 +228,8 @@
       "sha": "ecbd344f9c4fd00b3073150243edc02c3cc433d9",
       "description": "Audit and repair URDF robot models, export MJCF, test them in MuJoCo, with a visual 3D report.",
       "goal": "Fix a robot file",
-      "shot": "docs/report.png"
+      "shot": "docs/report.png",
+      "keywords": ["urdf", "robot", "repair", "broken", "validate", "mjcf", "inertia", "mesh", "mujoco", "fix"]
     },
     {
       "name": "robot-viewer",
@@ -221,7 +239,8 @@
       "sha": "dee0b123cfd97934d48edc732b8fac6133661adc",
       "description": "Turn a URDF robot into one compressed GLB and an embeddable, CSP-safe <robot-viewer> web component.",
       "goal": "Show a robot on a web page",
-      "shot": "examples/media/wren-preview.webp"
+      "shot": "examples/media/wren-preview.webp",
+      "keywords": ["urdf", "robot", "web", "embed", "viewer", "3d", "glb", "component", "display", "joint"]
     },
     {
       "name": "retarget-studio",
@@ -231,7 +250,8 @@
       "sha": "30a58a48f67e1c2f84b38d4a899f4557582b86f7",
       "description": "Retarget human motion capture (BVH) onto a URDF robot within its limits, with a side-by-side video.",
       "goal": "Copy human motion onto a robot",
-      "shot": "examples/reach-h1/reach-h1.jpg"
+      "shot": "examples/reach-h1/reach-h1.jpg",
+      "keywords": ["motion", "capture", "bvh", "mocap", "humanoid", "retarget", "dance", "human", "animation", "robot"]
     },
     {
       "name": "physics-studio",
@@ -241,7 +261,8 @@
       "sha": "e3ca86b3c39665d4bc4eba4f55b9ba8bdd75105c",
       "description": "A robot plus a plain-language task becomes a narrated MuJoCo physics clip with force overlays and a run log.",
       "goal": "Film a robot doing a task in physics",
-      "shot": "examples/pick-cube/out/pick-cube-preview.webp"
+      "shot": "examples/pick-cube/out/pick-cube-preview.webp",
+      "keywords": ["mujoco", "physics", "simulation", "simulate", "robot", "task", "pick", "grasp", "video"]
     },
     {
       "name": "replay-studio",
@@ -251,7 +272,8 @@
       "sha": "681f4f836f625cdf2b28d62f85eeecd29643b78b",
       "description": "One robot recording (rosbag, MCAP, LeRobot, CSV) becomes a synced replay video and a scrubbable offline viewer.",
       "goal": "Replay a robot recording",
-      "shot": "docs/replay.jpg"
+      "shot": "docs/replay.jpg",
+      "keywords": ["rosbag", "mcap", "lerobot", "recording", "episode", "replay", "dataset", "csv", "timeline", "teleop"]
     },
     {
       "name": "robot-reel",
@@ -261,7 +283,8 @@
       "sha": "0cc6d82d77b80f608ba07aafdf6299c6b23aee91",
       "description": "Turn a robot description (URDF) and a shot list into a voiced showcase video of the robot, made locally.",
       "goal": "Make a showcase video of a robot",
-      "shot": "examples/nib/nib-preview.webp"
+      "shot": "examples/nib/nib-preview.webp",
+      "keywords": ["robot", "showcase", "video", "urdf", "promo", "narrated", "turntable"]
     },
     {
       "name": "ar-models",
@@ -271,7 +294,8 @@
       "sha": "e358a716c568eaccc431fc65401c53b2f823e20a",
       "description": "Turn 3D models and robot files into AR files phones can place in the room: GLB for Android, USDZ for iPhone.",
       "goal": "Place a 3D model in my room",
-      "shot": "examples/lamp/lamp-preview.jpg"
+      "shot": "examples/lamp/lamp-preview.jpg",
+      "keywords": ["ar", "augmented", "reality", "usdz", "glb", "iphone", "android", "phone", "3d", "model", "room", "quick", "look", "furniture", "product"]
     },
     {
       "name": "scan-studio",
@@ -281,7 +305,8 @@
       "sha": "6e7aad23f6285812ee4448da5da2fe554450b5ab",
       "description": "A phone video or photo set of an object becomes a 3D model (GLB, optional USDZ) and a report, CPU only. Objects only; captures with detected faces are refused.",
       "goal": "Turn a phone video into a 3D model",
-      "shot": "docs/compare.jpg"
+      "shot": "docs/compare.jpg",
+      "keywords": ["scan", "photogrammetry", "photo", "video", "object", "3d", "model", "phone", "mesh", "capture"]
     },
     {
       "name": "eval-studio",
@@ -291,7 +316,8 @@
       "sha": "389f4e8c1ce8d4f09f9715306306e0469f984cb0",
       "description": "Test chatbots, RAG systems and agents like software: run cases, score answers, compare with the last run, gate CI and read a report.",
       "goal": "Test a chatbot like software",
-      "shot": "docs/report.jpg"
+      "shot": "docs/report.jpg",
+      "keywords": ["eval", "evaluate", "chatbot", "rag", "agent", "test", "score", "regression", "llm", "quality", "accuracy", "hallucination"]
     },
     {
       "name": "voice-loop",
@@ -301,7 +327,8 @@
       "sha": "2ed40e46588a9cfe3832813efaeada484801cb54",
       "description": "Build and benchmark a local voice assistant (VAD, Whisper, any OpenAI-compatible LLM, Kokoro) with per-stage latency.",
       "goal": "Build a voice assistant that runs locally",
-      "shot": "examples/island-helper/demo-poster.jpg"
+      "shot": "examples/island-helper/demo-poster.jpg",
+      "keywords": ["voice", "assistant", "whisper", "speech", "microphone", "local", "offline", "talk", "latency", "llm"]
     },
     {
       "name": "trace-studio",
@@ -311,7 +338,8 @@
       "sha": "1a2189be20b23fb04d9be9dc6b04e8a3a1193c5a",
       "description": "Turn an AI agent session into an anonymised replay page and a short narrated summary video.",
       "goal": "Replay what an agent did",
-      "shot": "docs/replay.jpg"
+      "shot": "docs/replay.jpg",
+      "keywords": ["agent", "trace", "session", "replay", "transcript", "debug", "share", "anonymise", "explain"]
     },
     {
       "name": "skill-ci",
@@ -321,7 +349,8 @@
       "sha": "ba5b72f63c1b0a6061b7d088c784d2e409fd89c8",
       "description": "GitHub Action and CLI that checks Claude Code skill repos: SKILL.md lint, secrets scan, script safety, media budget.",
       "goal": "Check a skill repository",
-      "shot": "docs/summary-pass.png"
+      "shot": "docs/summary-pass.png",
+      "keywords": ["skill", "lint", "github", "action", "ci", "check", "secrets", "validate", "skill.md"]
     }
   ],
   "projects": [

@@ -31,6 +31,7 @@ export function validateCatalog (cat) {
     if (!/^[0-9a-f]{40}$/.test(s.sha || '')) errors.push(`${s.name}: sha must be a full 40-character commit`)
     if (!s.description || s.description.length > 300) errors.push(`${s.name}: description missing or too long`)
     if (!s.goal || s.goal.length > 60) errors.push(`${s.name}: goal missing or longer than 60 characters`)
+    if (!Array.isArray(s.keywords) || s.keywords.length < 4 || s.keywords.some(k => !/^[a-z0-9][a-z0-9.-]*$/.test(k))) errors.push(`${s.name}: at least four lower-case keywords`)
     if (s.shot !== undefined && !/^(?!.*\.\.)[A-Za-z0-9][A-Za-z0-9._/-]*\.(png|jpe?g|gif|webp)$/.test(s.shot)) errors.push(`${s.name}: shot must be a picture inside the skill's repository`)
   }
   for (const [t, v] of Object.entries(cat.themes)) if (!v.heading) errors.push(`theme ${t}: heading missing`)
@@ -72,7 +73,8 @@ export function buildMarketplace (cat) {
       category: s.theme.replace(/^vin-/, ''),
       homepage: `https://github.com/${s.repo}`,
       license: 'MIT',
-      author: AUTHOR
+      author: AUTHOR,
+      keywords: s.keywords
     })
   }
   return {
@@ -164,7 +166,8 @@ function pin (cat) {
     if (r.status !== 0) throw new Error(`could not read ${s.repo}: ${r.stderr.trim()}`)
     s.sha = r.stdout.trim()
   }
-  fs.writeFileSync(path.join(ROOT, 'catalog.json'), JSON.stringify(cat, null, 2) + '\n')
+  const text = JSON.stringify(cat, null, 2).replace(/"keywords": \[[^\]]*\]/g, m => m.replace(/\s*\n\s*/g, ' ').replace('[ ', '[').replace(' ]', ']'))
+  fs.writeFileSync(path.join(ROOT, 'catalog.json'), text + '\n')
 }
 
 function main () {
