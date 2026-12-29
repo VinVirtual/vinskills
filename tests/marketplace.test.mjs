@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { ROOT, has, tmpdir } from './helpers.mjs'
-import { loadCatalog, validateCatalog, buildMarketplace, buildThemeManifest, outputs, spliceReadme } from '../scripts/build-marketplace.mjs'
+import { loadCatalog, validateCatalog, buildMarketplace, buildThemeManifest, outputs, spliceReadme, shotUrl, slug, bundles as allBundles } from '../scripts/build-marketplace.mjs'
 import { lintAll, parseFrontmatter, lintMarketplace } from '../scripts/validate.mjs'
 
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8')
@@ -36,7 +36,7 @@ test('marketplace: name, owner, vin-core first, bundles relative, skills pinned 
   assert.equal(m.plugins[0].name, 'vin-core')
   const names = m.plugins.map(p => p.name)
   assert.equal(new Set(names).size, names.length)
-  const bundles = ['vin-core', 'vin-media', 'vin-robotics', 'vin-ai-eval']
+  const bundles = Object.keys(allBundles(loadCatalog()))
   for (const b of bundles) assert.equal(m.plugins.find(p => p.name === b).source, `./plugins/${b}`)
   assert.deepEqual(m.plugins.filter(p => typeof p.source === 'string').map(p => p.name), bundles)
   const remote = m.plugins.filter(p => typeof p.source === 'object')
@@ -69,12 +69,48 @@ test('the repository holds no skill code: every skill is a pinned external repos
 
 test('every skill repository is listed once, with its README row linking to it', () => {
   const cat = loadCatalog()
-  assert.equal(cat.skills.length, 29)
   const readme = read('README.md')
-  for (const s of cat.skills) assert.ok(readme.includes(`[${s.name}](https://github.com/${s.repo})`), s.name)
+  assert.ok(readme.includes(`**${cat.skills.length} skills in ${Object.keys(cat.themes).length} bundles.**`))
+  for (const s of cat.skills) {
+    assert.ok(readme.includes(`[${s.name}](https://github.com/${s.repo})`), s.name)
+    assert.ok(readme.includes(`/plugin install ${s.name}@vinskills`), s.name)
+    if (s.shot) assert.ok(readme.includes(shotUrl(s)), `${s.name}: picture`)
+  }
 })
 
-test('every skill belongs to exactly one bundle and every bundle dependency exists', () => {
+test('the jump links at the top match the bundle headings', () => {
+  const readme = read('README.md')
+  for (const t of Object.values(loadCatalog().themes)) {
+    assert.ok(readme.includes(`\n### ${t.heading}\n`), t.heading)
+    assert.ok(readme.includes(`](#${slug(t.heading)})`), t.heading)
+  }
+  assert.equal(slug('Video, voice and web pages'), 'video-voice-and-web-pages')
+})
+
+test('goals and pictures are checked', () => {
+  const cat = loadCatalog()
+  const change = (o) => validateCatalog({ ...cat, skills: [{ ...cat.skills[0], ...o }, ...cat.skills.slice(1)] }).join('\n')
+  assert.match(change({ goal: '' }), /goal missing/)
+  assert.match(change({ goal: 'x'.repeat(61) }), /goal missing or longer/)
+  for (const shot of ['../x.png', '/etc/x.png', 'https://x.y/z.png', 'a/../../b.png', 'docs/x.svg', 'x"y.png']) assert.match(change({ shot }), /shot must be/, shot)
+  assert.equal(change({ shot: 'docs/x.webp' }), '')
+})
+
+test('picks: vin-top installs only skills that exist, and bad picks are caught', () => {
+  const cat = loadCatalog()
+  const names = new Set(cat.skills.map(s => s.name))
+  const deps = buildThemeManifest(cat, 'vin-top').dependencies
+  assert.ok(deps.length >= 5 && deps.length <= 12)
+  for (const d of deps) assert.ok(names.has(d), d)
+  assert.ok(read('README.md').includes('/plugin install vin-top@vinskills'))
+  const pick = (k, o) => validateCatalog({ ...cat, picks: { [k]: { ...cat.picks['vin-top'], ...o } } }).join('\n')
+  assert.match(pick('vin-top', { skills: ['nope'] }), /nope is not in the catalog/)
+  assert.match(pick('vin-top', { skills: [] }), /skills missing/)
+  assert.match(pick('vin-top', { skills: ['vin-docs', 'vin-docs'] }), /repeated/)
+  assert.match(pick('vin-core', {}), /clashes/)
+})
+
+test('every skill belongs to exactly one theme and every bundle dependency exists', () => {
   const cat = loadCatalog()
   const deps = Object.keys(cat.themes).flatMap(t => buildThemeManifest(cat, t).dependencies)
   assert.deepEqual([...deps].sort(), cat.skills.map(s => s.name).sort())

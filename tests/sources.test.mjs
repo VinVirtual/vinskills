@@ -40,6 +40,7 @@ for (const s of cat.skills) {
     assert.ok(fm.data.description && fm.data.description.length <= 1024, 'SKILL.md description missing or over 1024 characters')
     const licence = await api(`repos/${s.repo}/contents/LICENSE?ref=${s.sha}`)
     assert.equal(licence.status, 200, `${s.repo}@${s.sha} has no LICENSE`)
+    if (s.shot) assert.equal((await api(`repos/${s.repo}/contents/${s.shot}?ref=${s.sha}`)).status, 200, `${s.shot} is missing at the pinned commit`)
   })
 }
 

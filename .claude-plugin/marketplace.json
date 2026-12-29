@@ -51,6 +51,16 @@
       ]
     },
     {
+      "name": "vin-top",
+      "source": "./plugins/vin-top",
+      "description": "The hand-picked best of VinSkills in one install: a video maker, a page checker, a cost meter, documents to Markdown, link previews, a chatbot tester, and 3D and AR models. Installs: reel-studio, vin-site-qa, vin-meter, vin-docs, share-cards, eval-studio, robot-viewer, ar-models.",
+      "category": "bundle",
+      "tags": [
+        "bundle",
+        "top"
+      ]
+    },
+    {
       "name": "vin-house-build",
       "source": {
         "source": "github",

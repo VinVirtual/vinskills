@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- `vin-top`: the hand-picked top skills in one install.
+- The README shows a real result from each skill that has one, says what each skill is for in plain
+  words, and gives every skill its own install line.
+- `scripts/wall.mjs` draws the picture at the top from the skills' own examples.
+
+### Fixed
+- Three projects that are not public are no longer linked.
+
 ## [2.0.0] - 2026-11-24
 
 ### Changed
