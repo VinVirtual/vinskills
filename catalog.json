@@ -428,6 +428,17 @@
       "goal": "Walk through a real street in 3D",
       "shot": "examples/merdeka-square/dusk.jpg",
       "keywords": ["city", "street", "map", "openstreetmap", "osm", "buildings", "3d", "threejs", "glb", "real", "place", "town", "walk", "block", "neighbourhood"]
+    },
+    {
+      "name": "live-wallpaper",
+      "theme": "vin-media",
+      "repo": "VinVirtual/live-wallpaper",
+      "ref": "main",
+      "sha": "94023ffe68af38a0830ac367dc82f2284b3da10f",
+      "description": "An iPhone lock screen that changes with the time of day, the weather and the season. It writes one script for the free Scriptable app and previews every phone size.",
+      "goal": "Make a lock screen that changes",
+      "shot": "examples/hero.jpg",
+      "keywords": ["wallpaper", "lockscreen", "lock", "screen", "iphone", "ios", "scriptable", "shortcuts", "weather", "sunrise", "time", "day", "phone", "background"]
     }
   ],
   "projects": [

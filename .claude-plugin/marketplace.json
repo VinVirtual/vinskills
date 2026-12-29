@@ -23,7 +23,7 @@
     {
       "name": "vin-media",
       "source": "./plugins/vin-media",
-      "description": "Make videos, podcasts, dubs, voiced websites, talking avatars, courses, share cards and release notes on your own machine. Installs: reel-studio, podcast-studio, dub-studio, site-narrator, avatar-studio, talking-head, course-studio, share-cards, changelog-studio.",
+      "description": "Make videos, podcasts, dubs, voiced websites, talking avatars, courses, share cards and release notes on your own machine. Installs: reel-studio, podcast-studio, dub-studio, site-narrator, avatar-studio, talking-head, course-studio, share-cards, changelog-studio, live-wallpaper.",
       "category": "bundle",
       "tags": [
         "bundle",
@@ -1126,6 +1126,39 @@
         "walk",
         "block",
         "neighbourhood"
+      ]
+    },
+    {
+      "name": "live-wallpaper",
+      "source": {
+        "source": "github",
+        "repo": "VinVirtual/live-wallpaper",
+        "ref": "main",
+        "sha": "94023ffe68af38a0830ac367dc82f2284b3da10f"
+      },
+      "description": "An iPhone lock screen that changes with the time of day, the weather and the season. It writes one script for the free Scriptable app and previews every phone size.",
+      "category": "media",
+      "homepage": "https://github.com/VinVirtual/live-wallpaper",
+      "license": "MIT",
+      "author": {
+        "name": "Lashvin Manimaran",
+        "url": "https://github.com/VinVirtual"
+      },
+      "keywords": [
+        "wallpaper",
+        "lockscreen",
+        "lock",
+        "screen",
+        "iphone",
+        "ios",
+        "scriptable",
+        "shortcuts",
+        "weather",
+        "sunrise",
+        "time",
+        "day",
+        "phone",
+        "background"
       ]
     }
   ]
